@@ -130,8 +130,7 @@ This project is for educational and development purposes
 
 ## 👨‍💻 Author
 
-Developed by Arshid Ahmad Malik
-
+Developed by Nikhil Kumar Gupta 
 ---
 
 ## ⭐ Support
